@@ -1,3 +1,5 @@
+> Imported copy of [authenticator-sh/2fa](https://github.com/authenticator-sh/2fa) by authenticator-sh, kept for reference.
+
 <div align="center">
 
 <picture>
